@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(235, 161, 186);
+    box-sizing: border-box;
+}
+
+.title-card{
+    font-family: 'Segoe UI', '-apple-system', sans-serif, Garamond, Baskerville, "Baskerville Old Face", "Hoefler Text", "Times New Roman", serif;
+;
+    font-size: 300%;
+    font-weight: bolder;
+}
+
+.transaction{
+    font-size: 300%;
+    height: 200%;
+    width: 100%;
+    justify-self: center;
+    border-radius: 9999px;
+    border-color: rgb(241, 220, 223);
+    
+}
+
+.centered-container {
+    display: flex;
+    flex-direction: column; /* Stacks them vertically */
+    align-items: center;    /* Centers them horizontally */
+}
+
+.record{
+    font-size: 125%;
+    font-weight: bold;
+    color: #478460;
+}
