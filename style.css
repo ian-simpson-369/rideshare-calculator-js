@@ -1,11 +1,11 @@
 body{
     background-color: rgb(235, 161, 186);
     box-sizing: border-box;
+    font-family: 'Segoe UI', '-apple-system', sans-serif, Garamond, Baskerville, "Baskerville Old Face", "Hoefler Text", "Times New Roman", serif;
+;
 }
 
 .title-card{
-    font-family: 'Segoe UI', '-apple-system', sans-serif, Garamond, Baskerville, "Baskerville Old Face", "Hoefler Text", "Times New Roman", serif;
-;
     font-size: 300%;
     font-weight: bolder;
 }
@@ -20,11 +20,23 @@ body{
     
 }
 
+.running-percentage{
+    transform: translateY(-55px);
+    font-size: 300%;
+    color: aquamarine;
+    text-shadow: 3px 0 0px aqua,
+                 6px 1px 0px rgb(0, 170, 255);}
+    
+
 .centered-container {
     display: flex;
     flex-direction: column; /* Stacks them vertically */
     align-items: center;    /* Centers them horizontally */
 }
+
+.sub-container{display: flex;
+                gap: 20px;
+                flex-direction: row;}
 
 .record{
     font-size: 125%;

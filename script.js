@@ -7,12 +7,13 @@ const inputAmount = document.querySelector(".transaction")
 const solution = document.querySelector(".running-percentage")
 const income = document.querySelector(".income")
 const expense = document.querySelector(".expense")
+const list = document.querySelector('.record-list');
 solution.textContent = percent + "%"
 
 income.addEventListener("click", calculate)
 expense.addEventListener("click", calculate)
 
-//TODO figure a way so that clicking a button also adds a text content of the transaction
+
 //TODO account for floating point errors
 //TODO some
 function calculate(e) {
@@ -41,11 +42,11 @@ function calculate(e) {
 }
 
 function append(inputType, howMuch, currPercent){
-    const newDiv = document.createElement("div")
-    newDiv.textContent = `${inputType}          $ ${howMuch}            ${Math.floor(currPercent)} %`
-    newDiv.setAttribute("class", "record")
+    const newItem = document.createElement("li")
+    newItem.textContent = `${inputType}          $ ${howMuch}            ${Math.floor(currPercent)} %`
+    newItem.setAttribute("class", "record")
 
-    document.body.appendChild(newDiv)
+    list.appendChild(newItem)
 }
 
 
