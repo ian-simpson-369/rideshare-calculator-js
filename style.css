@@ -11,8 +11,8 @@ body{
 }
 
 .transaction{
-    font-size: 300%;
-    height: 200%;
+    font-size: 500%;
+    height: 17.5vh;
     width: 100%;
     justify-self: center;
     border-radius: 9999px;
@@ -20,8 +20,18 @@ body{
     
 }
 
+.button-container{margin-left: -6.25vw;}
+.income, .expense{
+    font-size: 250%;
+    width: 25vw;
+    height: 12.5vh;
+    background-color: pink;
+    border: 0.15rem solid rgb(216, 131, 214);
+    box-shadow: 0.5vh 0.3vh 0 0 rgb(157, 4, 181);
+}
+
 .running-percentage{
-    transform: translateY(-55px);
+    transform: translateY(15vh);
     font-size: 300%;
     color: aquamarine;
     text-shadow: 3px 0 0px aqua,
